@@ -2,6 +2,17 @@
 
 Entries are per plugin, headed `## <plugin> v<version> - YYYY-MM-DD`, grouped into New Features, Improvements, Bug Fixes, Other.
 
+## debugging v0.1.8 - 2026-12-22
+
+### New Features
+
+- `rca` agent briefs that involve a Kubernetes cluster carry a `**Cluster access:**` field, either `none` or `read-only, <cluster>`, with the allowed and prohibited kubectl commands
+
+### Improvements
+
+- `rca` asks for read-only cluster access once per cluster per session: the grant is recorded in the timeline and stated in later agent briefs instead of asked again
+- `rca` distinguishes structural root causes (something expected is absent) from behavioral ones, and says what evidence confirms them
+
 ## debugging v0.1.7 - 2026-11-10
 
 ### New Features
